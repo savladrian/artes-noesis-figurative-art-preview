@@ -7,7 +7,9 @@ Figurative illustration and narrative scenography with coherent character and en
 ## Taxonomy map
 
 ```mermaid
+%%{init: {"themeCSS":""}}%%
 flowchart TD
+  subgraph BlackCanvas[" "]
   P["The Helicomnium · Figurative Art"]
   P --> F0["Figurative Illustration"]
   P --> F1["Narrative Illustration"]
@@ -27,6 +29,8 @@ flowchart TD
   classDef result fill:#151515,stroke:#B477F2,color:#B477F2,stroke-width:2px;
   classDef system fill:#151515,stroke:#B477F2,color:#B477F2,stroke-width:2px;
   linkStyle default stroke:#B477F2,stroke-width:2px;
+  end
+  style BlackCanvas fill:#000000,stroke:#000000,filter:none;
 ```
 
 The branches show creative families. The two leaves illustrate variants of the first family, not the complete catalog.
@@ -34,7 +38,9 @@ The branches show creative families. The two leaves illustrate variants of the f
 ## How the planned workflow is organized
 
 ```mermaid
+%%{init: {"themeCSS":""}}%%
 flowchart LR
+  subgraph BlackCanvas[" "]
   A[Project] --> B[Family & variant]
   B --> C[View & style]
   R[Optional reference image] --> D[Reference roles]
@@ -52,6 +58,8 @@ flowchart LR
   classDef result fill:#151515,stroke:#B477F2,color:#B477F2,stroke-width:2px;
   classDef system fill:#151515,stroke:#B477F2,color:#B477F2,stroke-width:2px;
   linkStyle default stroke:#B477F2,stroke-width:2px;
+  end
+  style BlackCanvas fill:#000000,stroke:#000000,filter:none;
 ```
 
 - **Text-to-image:** describe the creative intent and choose a family, variant, view and style.
